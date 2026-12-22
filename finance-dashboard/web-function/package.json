@@ -1,0 +1,10 @@
+{
+  "name": "web-function",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
