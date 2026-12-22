@@ -1,0 +1,711 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 site/index.html 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835858139
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835872019
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835885805
+      }
+    ],
+    "1.2 site/style.css 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835858979
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835886168
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835894848
+      }
+    ],
+    "2.1 IIFE와 CONFIG 상수 객체 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835859165
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835895369
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835913492
+      }
+    ],
+    "2.2 상태 객체와 requestAnimationFrame 루프 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835859643
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835913996
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835933972
+      }
+    ],
+    "2.3 입력 처리 initInput 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835859779
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835934352
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835949484
+      }
+    ],
+    "2.4 별 배경 initStars, updateStars, drawStars 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835859894
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835949929
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835966303
+      }
+    ],
+    "2.5 TITLE 상태의 update와 draw 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835860011
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835965804
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835982433
+      }
+    ],
+    "3. Checkpoint: 작업 1~2 코드 리뷰 교차 점검": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835860155
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835984365
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836006816
+      }
+    ],
+    "4.1 resetGame 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835860387
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836008958
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836025052
+      }
+    ],
+    "4.2 PLAYING update 순서의 틀 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835860596
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836025487
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836050907
+      }
+    ],
+    "4.3 updatePlayer 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835860726
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836050365
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836066899
+      }
+    ],
+    "4.4 PLAYING draw 기초 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835860852
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836066525
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836086489
+      }
+    ],
+    "5.1 Player_Bullet 생성과 이동 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835860967
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836085960
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836105935
+      }
+    ],
+    "5.2 Player_Bullet 그리기 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835861093
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836105465
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836117729
+      }
+    ],
+    "6. Checkpoint: 작업 4~5 코드 리뷰 교차 점검": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835861228
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836118515
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836139243
+      }
+    ],
+    "7.1 updateFormation 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835861362
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836140850
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836159850
+      }
+    ],
+    "7.2 적 그리기 점검과 보완": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835861484
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836160394
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836171147
+      }
+    ],
+    "8.1 updateEnemyFire 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835861614
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836171806
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836186585
+      }
+    ],
+    "8.2 Enemy_Bullet 이동, 제거, 그리기 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835861743
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836186101
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836202042
+      }
+    ],
+    "9. Checkpoint: 작업 7~8 코드 리뷰 교차 점검": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835862033
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836202580
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836223671
+      }
+    ],
+    "10.1 overlaps 함수 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835862158
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836224202
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836236837
+      }
+    ],
+    "10.2 Player_Bullet과 Enemy 충돌 처리 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835862299
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836237335
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836253964
+      }
+    ],
+    "11.1 무적 타이머 갱신 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835862454
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836254577
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836269921
+      }
+    ],
+    "11.2 Enemy_Bullet과 우주선 충돌 처리 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835862572
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836270538
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836290091
+      }
+    ],
+    "11.3 drawShip 깜박임 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835862696
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836289605
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836302320
+      }
+    ],
+    "12. Checkpoint: 작업 10~11 코드 리뷰 교차 점검": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835862981
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836302896
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836331621
+      }
+    ],
+    "13.1 checkTransitions 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835863131
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836332369
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836345766
+      }
+    ],
+    "13.2 GAME_OVER, WIN 상태의 update 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835863253
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836345215
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836360572
+      }
+    ],
+    "13.3 중앙 문구 drawCenterText 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835863376
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836361083
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836374665
+      }
+    ],
+    "14. Checkpoint: 작업 13 코드 리뷰 교차 점검": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835863499
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836375447
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836402153
+      }
+    ],
+    "15.1 drawHud 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835863629
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836402837
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836417053
+      }
+    ],
+    "15.2 draw 마무리와 텍스트 점검": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835863757
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836417713
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836431893
+      }
+    ],
+    "15.3 파일 규칙 최종 정리": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835863890
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836432399
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836443636
+      }
+    ],
+    "16. Checkpoint: 작업 15 코드 리뷰 교차 점검": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835864025
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836444173
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836468478
+      }
+    ],
+    "17.1 세 파일 전체 재독과 Requirements 1~11 인수 조건 대조": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835864171
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836468930
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836511077
+      }
+    ],
+    "17.2 미충족 항목 수정과 재대조": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835864443
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836511613
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836521701
+      }
+    ],
+    "17.3 사용자 브라우저 플레이 점검 안내": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835864563
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836522229
+      },
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836524686
+      }
+    ],
+    "1. index.html과 style.css 작성": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835894964
+      }
+    ],
+    "2. game.js 뼈대: IIFE, CONFIG, 루프, 입력, 별, TITLE 화면": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797835982710
+      }
+    ],
+    "4. resetGame과 PLAYING 상태, 우주선 이동": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836086741
+      }
+    ],
+    "5. 플레이어 발사": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836118051
+      }
+    ],
+    "7. 편대 이동": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836171462
+      }
+    ],
+    "8. 적 발사": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836202340
+      }
+    ],
+    "10. 명중과 점수 충돌": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836254437
+      }
+    ],
+    "11. 목숨, 재등장, 무적 깜박임": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836302601
+      }
+    ],
+    "13. 종료 상태 GAME_OVER, WIN과 재시작": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836374816
+      }
+    ],
+    "15. HUD와 그리기 마무리": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836443871
+      }
+    ],
+    "17. 최종 코드 리뷰 교차 점검과 사용자 안내": [
+      {
+        "executionId": "9860a3f8-a033-4d17-bbb6-f92afba4db1d",
+        "chatSessionId": "sess_9969f1ba-1b1d-4ed5-bfaa-cbc59d17fb8a",
+        "timestamp": 1797836524861
+      }
+    ]
+  }
+}
