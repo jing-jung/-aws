@@ -1,0 +1,12 @@
+{
+  "name": "finance-csv-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that reads finance/2026-H2.csv and computes monthly summaries and comparisons",
+  "type": "module",
+  "main": "index.js",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
