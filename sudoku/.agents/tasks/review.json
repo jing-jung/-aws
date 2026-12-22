@@ -1,0 +1,8 @@
+{
+    "reviewDoc":  ".agents/tasks/review.md",
+    "verdict":  "APPROVED",
+    "findings":  [
+                     "No browser run of the DOM layer (possible, non-blocking): open index.html once to confirm.",
+                     "Ctrl/Meta+digit enters a digit and blocks browser shortcuts (confirmed, minor): skip digit handling when ctrlKey/metaKey is set."
+                 ]
+}

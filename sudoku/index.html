@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>스도쿠</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>스도쿠</h1>
+      <div class="top-controls">
+        <select id="difficulty" aria-label="난이도">
+          <option value="easy">쉬움</option>
+          <option value="medium" selected>보통</option>
+          <option value="hard">어려움</option>
+        </select>
+        <button id="new-game" class="primary">새 게임</button>
+      </div>
+    </header>
+
+    <section class="status">
+      <span>시간 <b id="timer">00:00</b></span>
+      <span>실수 <b id="mistakes">0</b></span>
+      <span>힌트 <b id="hints">0</b></span>
+    </section>
+
+    <div class="board-wrap">
+      <div id="board" class="board" role="grid" aria-label="스도쿠 판"></div>
+      <div id="message" class="message hidden" role="status"></div>
+    </div>
+
+    <p id="toast" class="toast" aria-live="polite"></p>
+
+    <section class="controls">
+      <button id="undo">되돌리기</button>
+      <button id="erase">지우기</button>
+      <button id="notes" aria-pressed="false">메모 <span id="notes-state">끔</span></button>
+      <button id="hint">힌트</button>
+    </section>
+
+    <section id="pad" class="pad" aria-label="숫자 패드"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
